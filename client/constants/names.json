@@ -1,0 +1,596 @@
+[
+  {
+    "number": 1,
+    "name": "الرَّحْمٰن",
+    "transliteration": "Ar-Rahman",
+    "meaning": "The Most Gracious"
+  },
+  {
+    "number": 2,
+    "name": "الرَّحِيم",
+    "transliteration": "Ar-Raheem",
+    "meaning": "The Most Merciful"
+  },
+  {
+    "number": 3,
+    "name": "الْمَلِك",
+    "transliteration": "Al-Malik",
+    "meaning": "The King and Owner of Dominion"
+  },
+  {
+    "number": 4,
+    "name": "الْقُدُّوس",
+    "transliteration": "Al-Quddus",
+    "meaning": "The Absolutely Pure"
+  },
+  {
+    "number": 5,
+    "name": "السَّلَام",
+    "transliteration": "As-Salam",
+    "meaning": "The Source of Peace and Safety"
+  },
+  {
+    "number": 6,
+    "name": "الْمُؤْمِن",
+    "transliteration": "Al-Mu’min",
+    "meaning": "The Giver of Faith and Security"
+  },
+  {
+    "number": 7,
+    "name": "الْمُهَيْمِن",
+    "transliteration": "Al-Muhaymin",
+    "meaning": "The Guardian"
+  },
+  {
+    "number": 8,
+    "name": "الْعَزِيز",
+    "transliteration": "Al-Aziz",
+    "meaning": "The Almighty"
+  },
+  {
+    "number": 9,
+    "name": "الْجَبَّار",
+    "transliteration": "Al-Jabbar",
+    "meaning": "The Compeller"
+  },
+  {
+    "number": 10,
+    "name": "الْمُتَكَبِّر",
+    "transliteration": "Al-Mutakabbir",
+    "meaning": "The Supreme"
+  },
+  {
+    "number": 11,
+    "name": "الْخَالِق",
+    "transliteration": "Al-Khaliq",
+    "meaning": "The Creator"
+  },
+  {
+    "number": 12,
+    "name": "الْبَارِئ",
+    "transliteration": "Al-Bari",
+    "meaning": "The Evolver"
+  },
+  {
+    "number": 13,
+    "name": "الْمُصَوِّر",
+    "transliteration": "Al-Musawwir",
+    "meaning": "The Fashioner"
+  },
+  {
+    "number": 14,
+    "name": "الْغَفَّار",
+    "transliteration": "Al-Ghaffar",
+    "meaning": "The Constant Forgiver"
+  },
+  {
+    "number": 15,
+    "name": "الْقَهَّار",
+    "transliteration": "Al-Qahhar",
+    "meaning": "The All-Prevailing One"
+  },
+  {
+    "number": 16,
+    "name": "الْوَهَّاب",
+    "transliteration": "Al-Wahhab",
+    "meaning": "The Supreme Bestower"
+  },
+  {
+    "number": 17,
+    "name": "الرَّزَّاق",
+    "transliteration": "Ar-Razzaq",
+    "meaning": "The Provider"
+  },
+  {
+    "number": 18,
+    "name": "الْفَتَّاح",
+    "transliteration": "Al-Fattah",
+    "meaning": "The Supreme Solver"
+  },
+  {
+    "number": 19,
+    "name": "اﻟﻌﻠﻴﻢ",
+    "transliteration": "Al-‘Alim",
+    "meaning": "The All-Knowing"
+  },
+  {
+    "number": 20,
+    "name": "اﻟﻘﺎﺑﺾ",
+    "transliteration": "Al-Qabid",
+    "meaning": "The Withholder"
+  },
+  {
+    "number": 21,
+    "name": "اﻟﺒﺎﺳﻂ",
+    "transliteration": "Al-Basit",
+    "meaning": "The Extender"
+  },
+  {
+    "number": 22,
+    "name": "اﻟﺨﺎﻓﺾ",
+    "transliteration": "Al-Khafid",
+    "meaning": "The Reducer"
+  },
+  {
+    "number": 23,
+    "name": "اﻟﺮاﻓﻊ",
+    "transliteration": "Ar-Rafi’",
+    "meaning": "The Elevating One"
+  },
+  {
+    "number": 24,
+    "name": "اﻟﻤﻌﺰ",
+    "transliteration": "Al-Mu’izz",
+    "meaning": "The Honourer-Bestower"
+  },
+  {
+    "number": 25,
+    "name": "اﻟﻤﺬل",
+    "transliteration": "Al-Mudhill",
+    "meaning": "The Dishonourer"
+  },
+  {
+    "number": 26,
+    "name": "السَّمِيع",
+    "transliteration": "As-Sami’",
+    "meaning": "The All-Hearing"
+  },
+  {
+    "number": 27,
+    "name": "الْبَصِير",
+    "transliteration": "Al-Basir",
+    "meaning": "The All-Seeing"
+  },
+  {
+    "number": 28,
+    "name": "الْحَكَم",
+    "transliteration": "Al-Hakam",
+    "meaning": "The Impartial Judge"
+  },
+  {
+    "number": 29,
+    "name": "الْعَدْل",
+    "transliteration": "Al-‘Adl",
+    "meaning": "The Just One"
+  },
+  {
+    "number": 30,
+    "name": "اللَّطِيف",
+    "transliteration": "Al-Latif",
+    "meaning": "The Subtle One"
+  },
+  {
+    "number": 31,
+    "name": "الْخَبِير",
+    "transliteration": "Al-Khabir",
+    "meaning": "The All-Aware"
+  },
+  {
+    "number": 32,
+    "name": "الْحَلِيم",
+    "transliteration": "Al-Halim",
+    "meaning": "The Most Forbearing"
+  },
+  {
+    "number": 33,
+    "name": "الْعَظِيم",
+    "transliteration": "Al-Azim",
+    "meaning": "The Magnificent, the Infinite"
+  },
+  {
+    "number": 34,
+    "name": "الْغَفُور",
+    "transliteration": "Al-Ghafoor",
+    "meaning": "The Great Forgiver"
+  },
+  {
+    "number": 35,
+    "name": "الشَّكُور",
+    "transliteration": "Ash-Shakoor",
+    "meaning": "The Most Appreciative"
+  },
+  {
+    "number": 36,
+    "name": "الْعَلِيّ",
+    "transliteration": "Al-Aliyy",
+    "meaning": "The Most High, the Exalted"
+  },
+  {
+    "number": 37,
+    "name": "الْكَبِير",
+    "transliteration": "Al-Kabeer",
+    "meaning": "The Most Great"
+  },
+  {
+    "number": 38,
+    "name": "الْحَفِيظ",
+    "transliteration": "Al-Hafiz",
+    "meaning": "The Preserver"
+  },
+  {
+    "number": 39,
+    "name": "المُقيِت",
+    "transliteration": "Al-Muqeet",
+    "meaning": "The Sustainer"
+  },
+  {
+    "number": 40,
+    "name": "الْحسِيب",
+    "transliteration": "Al-Haseeb",
+    "meaning": "The Reckoner"
+  },
+  {
+    "number": 41,
+    "name": "الْجَلِيل",
+    "transliteration": "Al-Jaleel",
+    "meaning": "The Majestic"
+  },
+  {
+    "number": 42,
+    "name": "الْكَرِيم",
+    "transliteration": "Al-Kareem",
+    "meaning": "The Most Generous, the Most Esteemed"
+  },
+  {
+    "number": 43,
+    "name": "الرَّقِيب",
+    "transliteration": "Ar-Raqeeb",
+    "meaning": "The Watchful"
+  },
+  {
+    "number": 44,
+    "name": "المُجِيب",
+    "transliteration": "Al-Mujeeb",
+    "meaning": "The Responsive One"
+  },
+  {
+    "number": 45,
+    "name": "الْوَاسِع",
+    "transliteration": "Al-Waasi’",
+    "meaning": "The All-Encompassing, the Boundless"
+  },
+  {
+    "number": 46,
+    "name": "الْحَكِيم",
+    "transliteration": "Al-Hakeem",
+    "meaning": "The All-Wise"
+  },
+  {
+    "number": 47,
+    "name": "الْوَدُود",
+    "transliteration": "Al-Wadud",
+    "meaning": "The Most Loving"
+  },
+  {
+    "number": 48,
+    "name": "الْمَجِيد",
+    "transliteration": "Al-Majeed",
+    "meaning": "The Glorious, the Most Honorable"
+  },
+  {
+    "number": 49,
+    "name": "الْبَاعِث",
+    "transliteration": "Al-Ba’ith",
+    "meaning": "The Infuser of New Life"
+  },
+  {
+    "number": 50,
+    "name": "الشَّهِيد",
+    "transliteration": "Ash-Shaheed",
+    "meaning": "The All-and-Ever Witnessing"
+  },
+  {
+    "number": 51,
+    "name": "الْحَق",
+    "transliteration": "Al-Haqq",
+    "meaning": "The Absolute Truth"
+  },
+  {
+    "number": 52,
+    "name": "الْوَكِيل",
+    "transliteration": "Al-Wakeel",
+    "meaning": "The Trustee, the Disposer of Affairs"
+  },
+  {
+    "number": 53,
+    "name": "الْقَوِي",
+    "transliteration": "Al-Qawiyy",
+    "meaning": "The All-Strong"
+  },
+  {
+    "number": 54,
+    "name": "الْمَتِين",
+    "transliteration": "Al-Mateen",
+    "meaning": "The Firm One"
+  },
+  {
+    "number": 55,
+    "name": "الْوَلِي",
+    "transliteration": "Al-Waliyy",
+    "meaning": "The Sole-Authority"
+  },
+  {
+    "number": 56,
+    "name": "الْحَمِيد",
+    "transliteration": "Al-Hamid",
+    "meaning": "The Praiseworthy"
+  },
+  {
+    "number": 57,
+    "name": "المُحصِي",
+    "transliteration": "Al-Muhsi",
+    "meaning": "The All-Enumerating, the Counter"
+  },
+  {
+    "number": 58,
+    "name": "المُبدِئ",
+    "transliteration": "Al-Mubdi",
+    "meaning": "The Originator, the Initiator"
+  },
+  {
+    "number": 59,
+    "name": "المُعيد",
+    "transliteration": "Al-Mueed",
+    "meaning": "The Restorer, the Reinstater"
+  },
+  {
+    "number": 60,
+    "name": "المُحيِي",
+    "transliteration": "Al-Muhyi",
+    "meaning": "The Giver of Life"
+  },
+  {
+    "number": 61,
+    "name": "المُمِيت",
+    "transliteration": "Al-Mumeet",
+    "meaning": "The Creator of Death"
+  },
+  {
+    "number": 62,
+    "name": "الْحَي",
+    "transliteration": "Al-Hayy",
+    "meaning": "The Ever-Living"
+  },
+  {
+    "number": 63,
+    "name": "الْقَيُّوم",
+    "transliteration": "Al-Qayyum",
+    "meaning": "The Sustainer, the Self-Subsisting"
+  },
+  {
+    "number": 64,
+    "name": "الْوَاجِد",
+    "transliteration": "Al-Wajid",
+    "meaning": "The Perceiver"
+  },
+  {
+    "number": 65,
+    "name": "الْمَاجِد",
+    "transliteration": "Al-Majid",
+    "meaning": "The Glorious, the Most Honorable"
+  },
+  {
+    "number": 66,
+    "name": "الواحِد",
+    "transliteration": "Al-Wahid",
+    "meaning": "The Only One"
+  },
+  {
+    "number": 67,
+    "name": "اَلاَحَد",
+    "transliteration": "Al-Ahad",
+    "meaning": "The Sole One"
+  },
+  {
+    "number": 68,
+    "name": "الصَّمَد",
+    "transliteration": "As-Samad",
+    "meaning": "The Supreme Provider"
+  },
+  {
+    "number": 69,
+    "name": "الْقَادِر",
+    "transliteration": "Al-Qadir",
+    "meaning": "The Omnipotent One"
+  },
+  {
+    "number": 70,
+    "name": "المُقتدِر",
+    "transliteration": "Al-Muqtadir",
+    "meaning": "The Creator of All Power"
+  },
+  {
+    "number": 71,
+    "name": "المُقدِّم",
+    "transliteration": "Al-Muqaddim",
+    "meaning": "The Expediter, the Promoter"
+  },
+  {
+    "number": 72,
+    "name": "المُؤخِّر",
+    "transliteration": "Al-Mu’akhkhir",
+    "meaning": "The Delayer"
+  },
+  {
+    "number": 73,
+    "name": "الأوَّل",
+    "transliteration": "Al-Awwal",
+    "meaning": "The First"
+  },
+  {
+    "number": 74,
+    "name": "الآخِر",
+    "transliteration": "Al-Akhir",
+    "meaning": "The Last"
+  },
+  {
+    "number": 75,
+    "name": "الظَّاهِر",
+    "transliteration": "Az-Zahir",
+    "meaning": "The Manifest"
+  },
+  {
+    "number": 76,
+    "name": "البَاطِن",
+    "transliteration": "Al-Batin",
+    "meaning": "The Hidden One, Knower of the Hidden"
+  },
+  {
+    "number": 77,
+    "name": "الوَالِي",
+    "transliteration": "Al-Wali",
+    "meaning": "The Sole Governor"
+  },
+  {
+    "number": 78,
+    "name": "المتعال",
+    "transliteration": "Al-Muta’ali",
+    "meaning": "The Self Exalted"
+  },
+  {
+    "number": 79,
+    "name": "البر",
+    "transliteration": "Al-Barr",
+    "meaning": "The Source of All Goodness"
+  },
+  {
+    "number": 80,
+    "name": "التواب",
+    "transliteration": "At-Tawwab",
+    "meaning": "The Ever-Accepter of Repentance"
+  },
+  {
+    "number": 81,
+    "name": "المنتقم",
+    "transliteration": "Al-Muntaqim",
+    "meaning": "The Retaliator"
+  },
+  {
+    "number": 82,
+    "name": "العفو",
+    "transliteration": "Al-Afuww",
+    "meaning": "The Pardoner"
+  },
+  {
+    "number": 83,
+    "name": "الرؤوف",
+    "transliteration": "Ar-Ra’oof",
+    "meaning": "The Most Kind"
+  },
+  {
+    "number": 84,
+    "name": "مالك الملك",
+    "transliteration": "Malik-ul-Mulk",
+    "meaning": "Master of the Kingdom, Owner of the Dominion"
+  },
+  {
+    "number": 85,
+    "name": "ذوالجلال والإكرام",
+    "transliteration": "Dhul-Jalaali Wal-Ikraam",
+    "meaning": "Possessor of Glory and Honour, Lord of Glory and Generosity"
+  },
+  {
+    "number": 86,
+    "name": "المقسط",
+    "transliteration": "Al-Muqsit",
+    "meaning": "The Just One"
+  },
+  {
+    "number": 87,
+    "name": "الجامع",
+    "transliteration": "Al-Jaami’",
+    "meaning": "The Gatherer, the Uniter"
+  },
+  {
+    "number": 88,
+    "name": "الغني",
+    "transliteration": "Al-Ghaniyy",
+    "meaning": "The Self-Sufficient, the Wealthy"
+  },
+  {
+    "number": 89,
+    "name": "المغني",
+    "transliteration": "Al-Mughni",
+    "meaning": "The Enricher"
+  },
+  {
+    "number": 90,
+    "name": "المانع",
+    "transliteration": "Al-Mani",
+    "meaning": "The Withholder"
+  },
+  {
+    "number": 91,
+    "name": "الضار",
+    "transliteration": "Ad-Dhaar",
+    "meaning": "The Distresser"
+  },
+  {
+    "number": 92,
+    "name": "النافع",
+    "transliteration": "An-Nafi’",
+    "meaning": "The Propitious"
+  },
+  {
+    "number": 93,
+    "name": "النور",
+    "transliteration": "An-Nur",
+    "meaning": "The Light"
+  },
+  {
+    "number": 94,
+    "name": "الهادي",
+    "transliteration": "Al-Hadi",
+    "meaning": "The Guide"
+  },
+  {
+    "number": 95,
+    "name": "البديع",
+    "transliteration": "Al-Badi’",
+    "meaning": "The Incomparable, the Originator"
+  },
+  {
+    "number": 96,
+    "name": "الباقي",
+    "transliteration": "Al-Baqi",
+    "meaning": "The Ever-Surviving, Everlasting"
+  },
+  {
+    "number": 97,
+    "name": "الوارث",
+    "transliteration": "Al-Warith",
+    "meaning": "The Inheritor, Heir"
+  },
+  {
+    "number": 98,
+    "name": "الرشيد",
+    "transliteration": "Ar-Rashid",
+    "meaning": "(The Guide) to the Right Path"
+  },
+  {
+    "number": 99,
+    "name": "(الصبور)",
+    "transliteration": "(As-Sabur)",
+    "meaning": "(The Patient)"
+  }
+]

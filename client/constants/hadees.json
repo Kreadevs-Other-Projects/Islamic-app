@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "title": "Intention in Actions",
+    "content": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
+    "reference": "Sahih Bukhari 1",
+    "meaningEnglish":
+       "Actions are judged by intentions.",
+    "meaningUrdu": "اعمال کا دار و مدار نیتوں پر ہے۔"
+  },
+  {
+    "id": "2",
+    "title": "The Best Among You",
+    "content": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+    "reference": "Sahih Bukhari 5027",
+    "meaningEnglish":
+      "The best among you are those who learn the Qur'an and teach it.",
+    "meaningUrdu": "تم میں سے بہترین وہ ہے جو قرآن سیکھے اور سکھائے۔"
+  },
+  {
+    "id": "3",
+    "title": "Controlling Anger",
+    "content": "لَا تَغْضَبْ",
+    "reference": "Sahih Bukhari 6116",
+    "meaningEnglish": "Do not become angry.",
+    "meaningUrdu": "غصہ مت کرو۔"
+  },
+  {
+    "id": "4",
+    "title": "Kindness to Parents",
+    "content":
+      "رِضَا اللَّهِ فِي رِضَا الْوَالِدِ وَسَخَطُ اللَّهِ فِي سَخَطِ الْوَالِدِ",
+    "reference": "Sunan Tirmidhi 1899",
+    "meaningEnglish":
+      "Allah's pleasure is in the parent's pleasure, and Allah's anger is in the parent's anger.",
+    "meaningUrdu":
+      "اللہ کی رضا والد کی رضا میں ہے اور اللہ کا غضب والد کے غضب میں ہے۔"
+  },
+  {
+    "id": "5",
+    "title": "Modesty is Part of Faith",
+    "content": "الْحَيَاءُ مِنَ الْإِيمَانِ",
+    "reference": "Sahih Muslim 35",
+    "meaningEnglish": "Modesty is part of faith.",
+    "meaningUrdu": "حیا ایمان کا حصہ ہے۔"
+  },
+  {
+    "id": "6",
+    "title": "The Strongest Believer",
+    "content":
+      "الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ",
+    "reference": "Sahih Muslim 2664",
+    "meaningEnglish":
+      "A strong believer is better and more beloved to Allah than a weak believer.",
+    "meaningUrdu":
+      "طاقتور مومن کمزور مومن سے بہتر اور اللہ کے نزدیک زیادہ محبوب ہے۔"
+  },
+  {
+    "id": "7",
+    "title": "The Importance of Smiling",
+    "content": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+    "reference": "Jami' at-Tirmidhi 1970",
+    "meaningEnglish": "Your smile in the face of your brother is charity.",
+    "meaningUrdu": "تمہاری مسکراہٹ تمہارے بھائی کے لیے صدقہ ہے۔"
+  },
+  {
+    "id": "8",
+    "title": "Helping Others",
+    "content":
+      "وَاللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ",
+    "reference": "Sahih Muslim 2699",
+    "meaningEnglish":
+      "Allah helps a servant as long as he helps his brother.",
+    "meaningUrdu": "اللہ بندے کی مدد کرتا رہتا ہے جب تک وہ اپنے بھائی کی مدد کرتا ہے۔"
+  },
+  {
+    "id": "9",
+    "title": "The Reward of Patience",
+    "content":
+      "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+    "reference": "Quran 2:153",
+    "meaningEnglish":
+      "Indeed, Allah is with the patient.",
+    "meaningUrdu": "بے شک، اللہ صبر کرنے والوں کے ساتھ ہے۔"
+  }
+]

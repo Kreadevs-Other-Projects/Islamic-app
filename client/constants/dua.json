@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "title": "Morning Dua",
+    "content": "اللّهُمَّ أَصْبَحْنا وَأَصْبَحَ المُلْكُ لِلّهِ",
+    "meaningEnglish": "O Allah, we have entered the morning, and so has the dominion that belongs to Allah.",
+    "meaningUrdu": "اے اللہ! ہم نے صبح کی اور بادشاہت اللہ کے لیے ہے۔"
+  },
+  {
+    "id": "2",
+    "title": "Evening Dua",
+    "content": "اللّهُمَّ أَمْسَيْنا وَأَمْسَى المُلْكُ لِلّهِ",
+    "meaningEnglish": "O Allah, we have entered the evening, and so has the dominion that belongs to Allah.",
+    "meaningUrdu": "اے اللہ! ہم نے شام کی اور بادشاہت اللہ کے لیے ہے۔"
+  },
+  {
+    "id": "3",
+    "title": "Before Eating",
+    "content": "بِسْمِ اللَّهِ وَعَلَى بَرَكَةِ اللَّهِ",
+    "meaningEnglish": "In the name of Allah and with the blessings of Allah.",
+    "meaningUrdu": "اللہ کے نام کے ساتھ اور اللہ کی برکت کے ساتھ۔"
+  },
+  {
+    "id": "4",
+    "title": "After Eating",
+    "content": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا",
+    "meaningEnglish": "All praise is for Allah who fed us and gave us drink.",
+    "meaningUrdu": "تمام تعریفیں اللہ کے لیے ہیں جس نے ہمیں کھلایا اور پلایا۔"
+  },
+  {
+    "id": "5",
+    "title": "Traveling Dua",
+    "content": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا",
+    "meaningEnglish": "Glory is to Him who has subjected this to us.",
+    "meaningUrdu": "پاک ہے وہ ذات جس نے اسے ہمارے لیے مسخر کیا۔"
+  },
+  {
+    "id": "6",
+    "title": "Dua Before Sleeping",
+    "content": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+    "meaningEnglish": "In Your name, O Allah, I die and I live.",
+    "meaningUrdu": "اے اللہ! تیرے نام کے ساتھ میں مرتا ہوں اور جیتا ہوں۔"
+  },
+  {
+    "id": "7",
+    "title": "Dua After Waking Up",
+    "content": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا",
+    "meaningEnglish": "All praise is for Allah who gave us life after causing us to die.",
+    "meaningUrdu": "تمام تعریفیں اللہ کے لیے ہیں جس نے ہمیں موت کے بعد زندگی دی۔"
+  },
+  {
+    "id": "8",
+    "title": "Dua for Forgiveness",
+    "content": "رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ",
+    "meaningEnglish": "My Lord, forgive me and accept my repentance.",
+    "meaningUrdu": "اے میرے رب! مجھے معاف فرما اور میری توبہ قبول فرما۔"
+  },
+  {
+    "id": "9",
+    "title": "Dua for Parents",
+    "content": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+    "meaningEnglish": "My Lord, have mercy upon them as they brought me up when I was small.",
+    "meaningUrdu": "اے میرے رب! ان پر رحم فرما جیسے انہوں نے بچپن میں میری پرورش کی۔"
+  },
+  {
+    "id": "10",
+    "title": "Dua for Protection",
+    "content": "اللّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي",
+    "meaningEnglish": "O Allah, protect me from in front of me and behind me.",
+    "meaningUrdu": "اے اللہ! مجھے میرے آگے اور پیچھے سے محفوظ رکھ۔"
+  }
+]
